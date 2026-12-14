@@ -33,11 +33,11 @@
     "homebridge": "^1.8.0 || ^2.0.0"
   },
   "dependencies": {
-    "@homebridge/plugin-ui-utils": "^2.2.6"
+    "@homebridge/plugin-ui-utils": "^2.3.1"
   },
   "devDependencies": {
-    "eslint": "^10.13.0",
+    "eslint": "^10.17.0",
     "@eslint/js": "^10.0.1",
-    "globals": "^17.13.0"
+    "globals": "^17.15.0"
   }
 }
